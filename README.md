@@ -1,3 +1,5 @@
+🇩🇪 [Deutsch](README.de.md) | 🇬🇧 **English**
+
 # MyCNC – Open-Source DIY CNC Router with 4th Axis and 4th/5th-Axis AC/BC Rotary Table
 
 ![MyCNC V4 with the AC rotary table on the machine bed (CAD view)](images/cnc-router/v4-overview-cad-with-ac-table.jpg)
